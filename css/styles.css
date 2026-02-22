@@ -43,12 +43,6 @@
     --color-success-content: hsla(76, 29%, 28%, 1);
     --color-info-content   : hsla(205, 32%, 31%, 1);
     --color-notice-content : hsla(51, 30%, 30%, 1);
-
-    /* shades 
-     * generated using 
-     * Tint & Shade Generator 
-     * (https://maketintsandshades.com/)
-     */
     --color-black  : #000000;
     --color-gray-19: #0a0a0a;
     --color-gray-18: #141414;
@@ -4566,4 +4560,3 @@ textarea::selection {
     line-height: 1.2; /* Mantiene la alineación */
     position: relative; /* Evita que el texto "moleste" el contenido debajo */
 }
-
